@@ -1,8 +1,8 @@
 FROM cgr.dev/chainguard/wolfi-base:latest AS rootfs
 
 # renovate: datasource=custom depName=archlinux-bootstrap
-ENV VERSION="2026.08.01"
-ENV SHASUM="9600cef264af08899eff8f8b9bb2dd141c748a0038b651256d335e489a8dd2f6"
+ENV VERSION="2026.11.01"
+ENV SHASUM="655bc99849b80859173fa39338a6c910185e952173f6a1a61526cfa34ab8339c"
 
 RUN apk add gnutar zstd curl && \
     curl -fLOJ --retry 3 https://fastly.mirror.pkgbuild.com/iso/$VERSION/archlinux-bootstrap-x86_64.tar.zst && \
